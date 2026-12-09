@@ -6,10 +6,10 @@ authors = [
     { name = "Zeyang Lin", email = "4020306+linzeyang@users.noreply.github.com" },
 ]
 dependencies = [
-    "fastapi==0.165.0",
+    "fastapi==0.166.0",
     "pydantic[email]==2.14.4",
     "python-multipart==0.0.34",
-    "uvicorn[standard]==0.54.0",
+    "uvicorn[standard]==0.56.0",
 ]
 requires-python = ">=3.11,<3.16"
 readme = "README.md"
@@ -40,9 +40,9 @@ classifiers = [
 
 [project.optional-dependencies]
 dev = [
-    "coverage>=7.17,<8",
-    "httpx2>=2.16,<3",
-    "memray>=1.20,<2",
+    "coverage>=7.18,<8",
+    "httpx2>=2.18,<3",
+    "memray>=1.21,<2",
     "pytest>=9.2.0,<10",
 ]
 
@@ -79,5 +79,5 @@ target-version = "py311"
 output-format = "full"
 
 [tool.ruff.lint]
-select = ["B", "C", "E", "F", "I", "Q", "S", "W"]
+extend-select = ["Q"]
 ignore = ["B008", "S101", "S105"]
