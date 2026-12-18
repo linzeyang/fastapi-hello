@@ -6,10 +6,10 @@ authors = [
     { name = "Zeyang Lin", email = "4020306+linzeyang@users.noreply.github.com" },
 ]
 dependencies = [
-    "fastapi==0.168.0",
+    "fastapi==0.168.3",
     "pydantic[email]==2.14.4",
-    "python-multipart==0.0.34",
-    "uvicorn[standard]==0.56.0",
+    "python-multipart==0.0.36",
+    "uvicorn[standard]==0.58.0",
 ]
 requires-python = ">=3.11,<3.16"
 readme = "README.md"
@@ -79,5 +79,5 @@ target-version = "py311"
 output-format = "full"
 
 [tool.ruff.lint]
-extend-select = ["Q"]
+extend-select = ["C", "E", "Q", "S", "W"]
 ignore = ["B008", "S101", "S105"]
