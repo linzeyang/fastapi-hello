@@ -1,5 +1,4 @@
 -r requirements.txt
 coverage>=7.18,<8
 httpx2>=2.18,<3
-memray>=1.21,<2
 pytest>=9.2.0,<10
